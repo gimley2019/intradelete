@@ -1,0 +1,8 @@
+2025/11/20 06:53:00.077045 Starting intradelete utility
+2025/11/20 06:53:00.077095 Target: 2024-06
+2025/11/20 06:53:00.077107 Dry run: true
+2025/11/20 06:53:00.077120 Batch size: 1000, Pause: 2s
+2025/11/20 06:53:00.077266 Connected to MongoDB successfully
+2025/11/20 06:53:00.077284 Date range: 2024-06-01 to 2024-07-01
+2025/11/20 06:53:00.089713 Found 0 documents to delete
+2025/11/20 06:53:00.089753 No documents found. Exiting.

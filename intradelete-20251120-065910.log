@@ -1,0 +1,9 @@
+2025/11/20 06:59:10.548141 Starting intradelete utility
+2025/11/20 06:59:10.548209 Target: 2024-03
+2025/11/20 06:59:10.548223 Dry run: true
+2025/11/20 06:59:10.548238 Batch size: 1000, Pause: 2s
+2025/11/20 06:59:10.548558 Connected to MongoDB successfully
+2025/11/20 06:59:10.548603 Date range: 2024-03-01 to 2024-04-01
+2025/11/20 06:59:29.516070 Found 159004798 documents to delete
+2025/11/20 06:59:29.516213 DRY RUN MODE - No documents will be deleted
+2025/11/20 06:59:29.516293 Would delete 159004798 documents in batches of 1000

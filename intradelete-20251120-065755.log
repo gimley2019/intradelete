@@ -1,0 +1,5 @@
+2025/11/20 06:57:57.243210 Starting intradelete utility
+2025/11/20 06:57:57.551660 Target: 2024-03
+2025/11/20 06:57:57.834855 Dry run: true
+2025/11/20 06:57:58.754691 Batch size: 1000, Pause: 2s
+2025/11/20 06:58:15.693865 Connected to MongoDB successfully

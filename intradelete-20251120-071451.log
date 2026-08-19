@@ -1,0 +1,7 @@
+2025/11/20 07:14:51.429661 Starting intradelete utility
+2025/11/20 07:14:51.429749 Target: 2024-03
+2025/11/20 07:14:51.429775 Dry run: false
+2025/11/20 07:14:51.429811 Batch size: 1000, Pause: 2s
+2025/11/20 07:14:51.430101 Connected to MongoDB successfully
+2025/11/20 07:14:51.430158 Date range: 2024-03-01 to 2024-04-01
+2025/11/20 07:15:06.437822 Found 159004798 documents to delete
